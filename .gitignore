@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data — never commit real transaction data
+*.csv
+data/
+
+# Models
+*.pkl
+*.joblib
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
